@@ -21,7 +21,6 @@ function createAxiosInstance(baseURL) {
     (error) => Promise.reject(error)
   );
 
-  // Response Interceptor
   api.interceptors.response.use(
     (response) => response,
     async (error) => {
