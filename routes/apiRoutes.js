@@ -17,5 +17,6 @@ router.get('/news', newsController);
 router.post('/payment', paymentController);
 
 router.update('/payment', paymentController);
+router.delete('/payment', paymentController);
 
 module.exports = router;
